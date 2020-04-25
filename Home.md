@@ -1,14 +1,32 @@
-# Selamat datang di **Bakwan Covid** > (Bersama, Kita Lawan Covid)_
+# Selamat datang di **Bakwan Covid** 
 
-**Bakwan Covid** adalah platform untuk menampilkan informasi barang yang dibutuhkan masing-masing institusi pelayanan kesehatan (**Rumah Sakit**, **Puskesmas**, dll) baik jenis atau jumlah alat/perlengkapan medis, khususnya dalam penanganan pandemi **Covid 19**.
+**Bakwan Covid** (Bersama, Kita Lawan Covid) adalah platform untuk menyajikan informasi barang kebutuhan masing-masing institusi pelayanan kesehatan (**Rumah Sakit**, **Puskesmas**, dll) secara spesifi, baik jenis dan jumlah alat/perlengkapan medis, khususnya dalam penanganan pandemi **Covid 19**.
 
-Dengan adanya platform ini, diharapkan para penyalur barang kebutuhan bagi tenaga medis dapat memiliki bahan pertimbangan yang cukup, untuk mendistribusikan barang kebutuhan medis secara efisien, merata dan tepat sasaran.
+Dengan adanya platform ini, diharapkan para penyalur barang kebutuhan bagi tenaga medis dapat memiliki bahan pertimbangan yang cukup untuk mendistribusikan barang kebutuhan medis secara efisien, merata dan tepat sasaran.
 
 ## Panduan penggunaan aplikasi Bakwan Covid untuk Donatur
 
 ### Fitur Pencarian/_Search_
 
-### Cara melihat rincian/_detil_ Informasi Institusi Pelayanan Kesehatan
+"gifSearch001"
+
+"gifSearch002"
+
+"gifSearch003"
+
+Fitur pencarin/_search_ dapat digunakan untuk mencari Instansi Pelayanan Kesehatan tertentu, baik berdasarkan nama, alamat, wilayah dan kode pos
+
+### Rincian/_detil_ Informasi Institusi Pelayanan Kesehatan
+
+"gifClickDetail"
+
+Klik ... yang terpampang pada halaman utama untuk melihat rincian/_detil informasi Institusi Pelayanan Kesehatan yang dikehendaki
+
+Setelah klik ... "anda" akan dialhikan pada halaman rincian/_detil_ rumah sakit seperti pada gambar dibawah ini :
+
+"imageHospitalInfoDetail"
+
+(Keterangan gambar: ... )
 
 ## Panduan penggunaan aplikasi Bakwan Covid untuk Institusi Pelayanan Kesehatan
 
