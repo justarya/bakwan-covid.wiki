@@ -1,4 +1,5 @@
-# Selamat datang di **Bakwan Covid** _(Bersama, Kita Lawan Covid)_
+# Selamat datang di **Bakwan Covid**
+_(Bersama, Kita Lawan Covid)_
 
 **Bakwan Covid** adalah platform untuk menampilkan informasi barang yang dibutuhkan masing-masing institusi pelayanan kesehatan (**Rumah Sakit**, **Puskesmas**, dll) baik jenis atau jumlah alat/perlengkapan medis, khususnya dalam penanganan pandemi **Covid 19**.
 
