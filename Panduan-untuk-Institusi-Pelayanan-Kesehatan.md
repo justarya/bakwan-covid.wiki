@@ -82,4 +82,4 @@ Keluhan bisa disampaikan dengan klik tombol `Lapor Bug?` di bagian halaman palin
 Selamat menggunakan platform ini dan selamat bertugas.  
 <br>
 Salam,  
-Team Bakwan Covid
+Tim Bakwan Covid
