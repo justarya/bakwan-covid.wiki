@@ -22,4 +22,4 @@ Keluhan/Kritik dan saran bisa disampaikan dengan klik tombol `Lapor Bug?` di bag
 Selamat menggunakan platform ini.  
 <br>
 Salam,  
-Team Bakwan Covid
+Tim Bakwan Covid
