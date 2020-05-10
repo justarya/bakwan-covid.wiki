@@ -4,109 +4,111 @@
 
 Dengan adanya platform ini, diharapkan para penyalur barang kebutuhan bagi tenaga medis dapat memiliki bahan pertimbangan yang cukup untuk mendistribusikan barang kebutuhan medis secara efisien, merata dan tepat sasaran.
 
-## Panduan penggunaan aplikasi Bakwan Covid untuk Donatur
+## Daftar Isi
+- [Panduan untuk Donatur](#panduan-untuk-donatur)
+  - [Fitur Pencarian](#fitur-pencarian)
+  - [Rincian/_detil_ Informasi Institusi Pelayanan Kesehatan](#rinciandetil-informasi-institusi-pelayanan-kesehatan)
+- [Panduan untuk Institusi Pelayanan Kesehatan](#panduan-untuk-institusi-pelayanan-kesehatan)
+  - [Cara Registrasi Sebagai Institusi Pelayanan Kesehatan](#cara-registrasi-sebagai-institusi-pelayanan-kesehatan)
+  - [Cara masuk/_login_ sebagai Institusi Pelayanan Kesehatan](#cara-masuklogin-sebagai-institusi-pelayanan-kesehatan)
+  - [Cara mengubah dan menambah Informasi Kontak PIC](#cara-mengubah-dan-menambah-informasi-kontak-pic)
+  - [Cara mengubah Informasi Kebutuhan Pasokan](#cara-mengubah-informasi-kebutuhan-pasokan)
+  - [Cara menyampaikan keluhan dan saran mengenai aplikasi Bakwan Covid](#cara-menyampaikan-keluhan-dan-saran-mengenai-aplikasi-bakwan-covid)
 
-### Fitur Pencarian/_Search_
 
-"gifSearch001"
+## Panduan untuk Donatur
 
-"gifSearch002"
+### Fitur Pencarian
 
-"gifSearch003"
+Fitur pencarian dapat digunakan untuk mencari Instansi Pelayanan Kesehatan tertentu, baik berdasarkan nama, alamat, wilayah dan kode pos. Fitur pencarian bisa diakses **pada halaman utama**.
 
-Fitur pencarin/_search_ dapat digunakan untuk mencari Instansi Pelayanan Kesehatan tertentu, baik berdasarkan nama, alamat, wilayah dan kode pos
+1. Isi kolom pencarian
+2. Klik enter
+
+![](https://i.ibb.co/17XsJwL/Screen-Shot-2020-05-10-at-14-36-34.png)
 
 ### Rincian/_detil_ Informasi Institusi Pelayanan Kesehatan
+1. **Klik nama institusi pelayanan kesehatan** yang terpampang pada halaman utama untuk melihat rincian/_detil informasi Institusi Pelayanan Kesehatan yang dikehendaki
+![](https://i.ibb.co/jTdPyvR/Screen-Shot-2020-05-10-at-14-38-06.png)
+Setelah melakukan langkah tersebut akan dialihkan pada halaman rincian/_detil_ rumah sakit seperti pada gambar dibawah ini:
+![](https://i.ibb.co/4MBjMYJ/Screen-Shot-2020-05-10-at-14-50-47.png)
 
-"gifClickDetail"
+## Panduan untuk Institusi Pelayanan Kesehatan
 
-Klik ... yang terpampang pada halaman utama untuk melihat rincian/_detil informasi Institusi Pelayanan Kesehatan yang dikehendaki
+### Cara Registrasi Sebagai Institusi Pelayanan Kesehatan
+1. Klik `Buat Akun RS?`
+![](https://i.ibb.co/mNVDnH6/Screen-Shot-2020-05-10-at-14-39-14.png)
 
-Setelah klik ... "anda" akan dialihkan pada halaman rincian/_detil_ rumah sakit seperti pada gambar dibawah ini :
+2. Kemudian **isi Google Form** dan **kirim Google Form** (Pastikan email tertera bisa dihubungi dan merupakah email resmi Institusi Pelayanan Kesehatan)
+![](https://i.ibb.co/QjXP0Cr/Screen-Shot-2020-05-10-at-14-52-10.png)
 
-"imageHospitalInfoDetail"
+**PENTING**!  
+Setelah melakukan prosedur seperti pada petunjuk diatas, tim Bakwan Covid akan menghubungi institusi pelayanan kesehatan untuk melakukan verifikasi identitas berdasarkan informasi yang tertera di Google Form.
+Untuk itu, **pastikan bahwa tidak ada kesalahan penulisan atau pun kekeliruan informasi** dalam pengisian Google Form
 
-(Keterangan gambar: ... )
+Setelah verifikasi dilakukan dan kami akan menghubungi PIC institusi pelayanan kesehatan melalui email untuk menyerahkan Akun Pengguna/_User Account_ Bakwan Covid.
 
-## Panduan penggunaan aplikasi Bakwan Covid untuk Institusi Pelayanan Kesehatan
+### Cara masuk/_login_ sebagai Institusi Pelayanan Kesehatan
+1. Klik `masuk` pada halaman utama Bakwan Covid
+![](https://i.ibb.co/bvhrmVn/Screen-Shot-2020-05-10-at-14-39-46.png)
+Setelah melakukan prosedur seperti pada petunjuk diatas, anda akan diarahkan ke halaman untuk masuk/_login_
+2. Pada halaman ini, silahkan mengisi username dan password pada kolom yang telah disediakan
 
-### Cara Registrasi Akun Pengguna/_user_ aplikasi Bakwan Covid
+3. Lalu klik `Kirim`
+![](https://i.ibb.co/KmG9r1k/Screen-Shot-2020-05-10-at-14-40-56.png)
+<br />
+<br />
 
-klik "buat akun rs?" >> isi Google Form >> kirim Google Form 
+### Cara mengubah dan menambah Informasi Kontak PIC
+> Pastikan anda sudah masuk/_login_
 
-Setelah melakukan prosedur seperti pada petunjuk diatas, team admin Bakwan Covid akan menghubungi admin institusi pelayanan kesehatan ... untuk melakukan verifikasi identitas dan ... berdasarkan informasi yang ... Google Form
-Untuk itu, pastikan bahwa tidak ada kesalahan penulisan atau pun kekeliruan informasi dalam pengisian Google Form
+1. Dari halaman utama Bakwan Covid, klik `Dashboard`
+![](https://i.ibb.co/rch65xN/Screen-Shot-2020-05-10-at-15-54-23.png)
+Setelah **klik `Dashboard`** anda akan diarahkan ke halaman `Dashboard` akun Bakwan Covid anda. Pada halaman `Dashboard`, pastikan anda membuka panel `Informasi`.
 
-Setelah verifikasi dilakukan dan ... kami akan menghubungi PIC institusi pelayanan kesehatan ... yang ... untuk menyerahkan Akun Pengguna/_User Account_ Bakwan Covid
+2. Untuk membuka panel `Informasi`, **klik `Info`** pada panel menu disebelah kiri atas pada halaman `Dashboard` akun Bakwan Covid anda.
+![](https://i.ibb.co/Y2qYtXS/Screen-Shot-2020-05-10-at-14-42-02.png)
 
-### Cara masuk/_login_ menggunakan Akun Pengguna/_User Account_ aplikasi Bakwan Covid
+3. Untuk menambah kontak, **klik `+ Tambah kontak`** pada kolom `Telepon/Kontak`
+![](https://i.ibb.co/qJTY0Nd/Screen-Shot-2020-05-10-at-14-42-49.png)
 
-klik "masuk" pada halaman utama Bakwan Covid
-Setelah melakukan prosedur seperti pada petunjuk diatas, anda akan ... ke halaman untuk masuk/_login_
-pada halaman ini, silahkan mengisi username dan password pada kolom yang telah disediakan
-Lalu klik "masuk"
+4. Masukan `Informasi` kontak sesuai yang dikehendaki pada field kosong yang muncul setelah melakukan prosedur sesuai dengan petunjuk diatas
+![](https://i.ibb.co/0Kh7sVX/Screen-Shot-2020-05-10-at-16-19-41.png)
 
-...
+5. Klik simpan
+![](https://i.ibb.co/bRXQNm6/Screen-Shot-2020-05-10-at-16-21-42.png)
 
+### Cara mengubah Informasi Kebutuhan Pasokan
 
-### Cara _edit_ Informasi Akun Pengguna/_User Account_ aplikasi Bakwan Covid
+> Pastikan anda sudah masuk/_login_
 
-### Cara _edit_ dan menambah Informasi Kontak PIC 
-Pastikan anda sudah masuk/_login_
+1. Dari halaman utama Bakwan Covid, **klik `Dashboard`**
+![](https://i.ibb.co/rch65xN/Screen-Shot-2020-05-10-at-15-54-23.png)
+Setelah klik `Dashboard` anda akan diarahkan ke halaman _dashboard_ akun Bakwan Covid anda
+Pada halaman `Dashboard`, pastikan anda membuka panel `Pasokan`
 
-Dari halaman utama Bakwan Covid, klik "Dashboard"
-Setlah klik "Dashboard" anda akan ... ke halaman _dashboard_ akun Bakwan Covid anda
-Pada halaman _dashboard_, pastikan anda membuka panel "Informasi"
-Untuk membuka panel "Informasi", klik "Info" pada panel menu disebelah kiri atas pada halaman _dashboard_ akun Bakwan Covid anda
+2. Untuk membuka panel `Pasokan`, **klik `Pasokan`** pada panel menu disebelah kiri atas pada halaman `Dashboard` akun Bakwan Covid anda
+![](https://i.ibb.co/rH7drkx/Screen-Shot-2020-05-10-at-14-43-18.png)
 
-Untuk menambah kontak,
-"Klik" "+Tambah kontak" pada kolom "Telepon/Kontak"
-input informasi kontak sesuai yang dikehendaki pada field kosong yang muncul setelah melakukan prosedur sesuai dengan petunjuk diatas
+#### Untuk menambahkan _item_/barang pasokan yang dibutuhkan
 
-Untuk edit kontak,
-"Klik" pada field kontak yang dikehendaki untuk di edit
-setelah itu input seusai dengan informasi yang dikehendaki
+1. Klik `+buat`
+![](https://i.ibb.co/V39PPJX/Screen-Shot-2020-05-10-at-14-47-25.png)
+Setelah itu pada panel `Pasokan` akan muncul field kosong.
+2. Pilihlah barang yang dibutuhkan, untuk memasukan jumlah _item_/barang yang dibutuhkan dan Klik tombol simpan
+![](https://i.ibb.co/hYm3r40/Screen-Shot-2020-05-10-at-14-48-11.png)
 
-Untuk menghapus kontak,
-"Klik" icon ... yang tepat berada disebelah informasi kontak
-
-### Cara _update_ Informasi Kebutuhan Pasokan
-
-Pastikan anda sudah masuk/_login_
-
-Dari halaman utama Bakwan Covid, klik "Dashboard"
-Setlah klik "Dashboard" anda akan ... ke halaman _dashboard_ akun Bakwan Covid anda
-Pada halaman _dashboard_, pastikan anda membuka panel "Pasokan"
-Untuk membuka panel "Pasokan", klik "Pasokan" pada panel menu disebelah kiri atas pada halaman _dashboard_ akun Bakwan Covid anda
-
-"gifUserDashboard001"
-
-Untuk menambahkan _item_/barang pasokan yang dibutuhkan,
-
-klik "+buat" >> setelahnya pada panel "Pasokan" akan muncul field kosong
-
-... untuk memilih _item_/barang yang dibutuhkan
-
-... untuk memasukan jumlah _item_/barang yang dibutuhkan
-
-Lalu klik icon ... untuk menyimpan dan menampilkan informasi terebut pada panel "Pasokan" anda
-
-Lakukan prosedur seperti pada petunjuk diatas untuk menambahkan _item_/barang pasokan yang dibutuhkan lainnya
-
-Untuk edit jenis & jumlah _item_/barang pasokan,
-Klik icon ... 
-
-Untuk melakukan edit jumlah _item_/barang pasokan,
-Klik icon ... 
-
-
-
+#### Untuk mengubah jumlah _item_/barang pasokan,
+1. Klik gambar pensil
+![](https://i.ibb.co/TrJVyH7/Screen-Shot-2020-05-10-at-14-43-47.png)
+2. Ubah jumlah kebutuhan barang dan simpan
+![](https://i.ibb.co/80z4286/Screen-Shot-2020-05-10-at-14-44-37.png)
 
 ### Cara menyampaikan keluhan dan saran mengenai aplikasi Bakwan Covid 
 
-Selamat menggunakan platform ini
-Selamat bertugas
-
+Keluhan bisa disampaikan dengan klik tombol `Lapor Bug?` di bagian halaman paling bawah.
+![](https://i.ibb.co/KVJrFrt/Screen-Shot-2020-05-10-at-14-46-22.png)
+Selamat menggunakan platform ini dan selamat bertugas.  
+<br>
 Salam,
-
 Team Bakwan Covid
